@@ -17,7 +17,7 @@ Projektet består af tre hovedkomponenter:
 
 ## 🏗️ Arkitektur & Tekniske Komponenter
 
-Alle ABAP-artefakter (databasetabeller, CDS-views, Behavior Definitions, Service Bindings og ABAP-klasser) er synkroniseret via **abapGit** og findes i mappen [`src/`](https://github.com).
+Alle ABAP-artefakter (databasetabeller, CDS-views, Behavior Definitions, Service Bindings og ABAP-klasser) er synkroniseret via **abapGit** og findes i mappen [`src/`](https://github.com/nielsthaumann/SAP/tree/main/src)).
 
 ### 1. Databasetabel (`ZSPAC112_ATS`)
 Tabellen er defineret i ABAP Dictionary og rummer både stamdata for ansøgere/jobopslag samt beregnede nøgletal:
