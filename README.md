@@ -2,6 +2,8 @@
 
 Dette projekt er udviklet som afslutning på SAP-specialiseringen hos **Specialisterne Academy** (25. november 2026). Løsningen demonstrerer, hvordan **SAP S/4HANA (ABAP Cloud)**, **SAP Fiori Elements** og **lokale sprogmodeller (LLM)** kan kombineres til at automatisere og kvalitetssikre screening af kandidater i en rekrutteringsproces.
 
+[![Demo af SAP Fiori-appen](https://github.com/user-attachments/assets/210ee6c7-d4d3-4d8f-972b-d1a7777d39dd)](https://1drv.ms/v/c/dff00683a4bc7cb9/IQAG580iFxMfQZm_L_asCF16AWqSu3eH5AxWxwhTcO8HKc4?e=mkXwJy)
+
 🎥 **[Se demo-video af SAP Fiori-appen her](https://1drv.ms/v/c/dff00683a4bc7cb9/IQAG580iFxMfQZm_L_asCF16AWqSu3eH5AxWxwhTcO8HKc4?e=mkXwJy)**
 
 ---
