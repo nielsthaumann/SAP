@@ -51,11 +51,11 @@ Udover ABAP-koden indeholder dette repository de rå data og testresultater fra 
 * **[`ats_resume_dataset_elite_v3.csv`](https://github.com)** – Primært datasæt med CV'er, jobbeskrivelser og match-scores, som indlæses i SAP via ABAP.
 * **Benchmark-resultater (100 cases pr. jobrolle):**
   * [`benchmark_resultater_Backend_Developer_100_cases.csv`](https://github.com/nielsthaumann/SAP/blob/main/ats_resume_dataset_elite_v3.csv)
-  * [`benchmark_resultater_Data_Analyst_100_cases.csv`](https://github.com)
-  * [`benchmark_resultater_Data_Scientist_100_cases.csv`](https://github.com)
-  * [`benchmark_resultater_Frontend_Developer_100_cases.csv`](https://github.com)
-  * [`benchmark_resultater_ML_Engineer_100_cases.csv`](https://github.com)
-  * [`benchmark_resultater_Software_Engineer_100_cases.csv`](https://github.com)
+  * [`benchmark_resultater_Data_Analyst_100_cases.csv`](https://github.com/nielsthaumann/SAP/blob/main/benchmark_resultater_Backend_Developer_100_cases.csv)
+  * [`benchmark_resultater_Data_Scientist_100_cases.csv`]([https://github.com](https://github.com/nielsthaumann/SAP/blob/main/benchmark_resultater_Data_Scientist_100_cases.csv)
+  * [`benchmark_resultater_Frontend_Developer_100_cases.csv`]([https://github.com](https://github.com](https://github.com/nielsthaumann/SAP/blob/main/benchmark_resultater_Frontend_Developer_100_cases.csv))
+  * [`benchmark_resultater_ML_Engineer_100_cases.csv`]([https://github.com](https://github.com](https://github.com/nielsthaumann/SAP/blob/main/benchmark_resultater_ML_Engineer_100_cases.csv))
+  * [`benchmark_resultater_Software_Engineer_100_cases.csv`]([https://github.com](https://github.com](https://github.com/nielsthaumann/SAP/blob/main/benchmark_resultater_Software_Engineer_100_cases.csv))
 
 ---
 
