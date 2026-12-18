@@ -48,7 +48,7 @@ Til evaluering af CV'er op imod jobbeskrivelser er der anvendt **Gemma 3 12B** (
 
 Udover ABAP-koden indeholder dette repository de rå data og testresultater fra projektet:
 
-* **[`ats_resume_dataset_elite_v3.csv`](https://github.com)** – Primært datasæt med CV'er, jobbeskrivelser og match-scores, som indlæses i SAP via ABAP.
+* **[`ats_resume_dataset_elite_v3.csv`](https://www.kaggle.com/datasets/amaymishra11/resume-screening-dataset-ats-and-nlp-ready?resource=download)** – Primært datasæt med CV'er, jobbeskrivelser og match-scores, som indlæses i SAP via ABAP.
 * **Benchmark-resultater (100 cases pr. jobrolle):**
   * [`benchmark_resultater_Backend_Developer_100_cases.csv`](https://github.com/nielsthaumann/SAP/blob/main/ats_resume_dataset_elite_v3.csv)
   * [`benchmark_resultater_Data_Analyst_100_cases.csv`](https://github.com/nielsthaumann/SAP/blob/main/benchmark_resultater_Backend_Developer_100_cases.csv)
