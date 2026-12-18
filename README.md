@@ -43,12 +43,9 @@ Til evaluering af CV'er op imod jobbeskrivelser er der anvendt **Gemma 3 12B** (
 * **Validering:** Statistisk validering (logistisk regression) viser, at AI'ens match-score forklarer **87 % af variationen** i rekrutteringskonsulenters faktiske shortlisting af backend-udviklere.
 
 ### Logistisk Regression: AI Match Score vs. Human Shortlisting
-![Logistisk regression for Backend Developer](images/logistic_regression_backend.png)
-*Figur 1: Sandsynligheden for, at en kandidat bliver shortlisted af en rekrutteringskonsulent (Y-aksen), som funktion af AI'ens match-score (X-aksen) for 100 Backend Developer-cases.*
+<img width="650" height="450" alt="benchmark_logistic_Backend_Developer_100_cases" src="https://github.com/user-attachments/assets/6a93e53c-aa2f-4668-b214-dd663d4d7139" />
 
-### Sammenligning på tværs af jobroller
-![Benchmark resultater på tværs af jobroller](images/benchmark_all_roles.png)
-*Figur 2: Fordeling og sammenhæng mellem AI-score og shortlisting på tværs af alle 6 testede IT-jobroller (600 cases i alt).*
+*Figur 1: Sandsynligheden for, at en kandidat bliver shortlisted af en rekrutteringskonsulent (Y-aksen), som funktion af AI'ens match-score (X-aksen) for 100 Backend Developer-cases.*
 
 ---
 
