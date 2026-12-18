@@ -67,4 +67,4 @@ Udover ABAP-koden indeholder dette repository de rå data og testresultater fra 
 
 ## 👤 Forfatter
 **Niels Trusbak Haumann**  
-[LinkedIn](https://linkedin.com) | [GitHub](https://github.com/nielsthaumann)
+[LinkedIn](https://www.linkedin.com/in/nielsthaumann/) | [GitHub](https://github.com/nielsthaumann)
