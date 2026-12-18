@@ -26,7 +26,7 @@ Tabellen er defineret i ABAP Dictionary og rummer både stamdata for ansøgere/j
 * **Scores & AI-analyse:** `skill_match_score`, `experience_match`, `education_match`, `final_score`, `shortlisted`, `similarity_score`, `ai_score`, `ai_feedback`
 * **Metadata:** `created_by`, `created_at`, `last_changed_by`, `last_changed_at`
 
-👉 *Se koden i [`src/`]([zspac112_ats.tabl.xml](https://github.com/nielsthaumann/SAP/blob/main/src/zspac112_ats/zspac112_ats.tabl.xml).*
+👉 *Se koden i [zspac112_ats.tabl.xml](https://github.com/nielsthaumann/SAP/blob/main/src/zspac112_ats/zspac112_ats.tabl.xml).*
 
 ### 2. Automatiseret Data-loader (`ZSPAC112_CL_LOAD_ATS`)
 I SAP BTP ABAP Environment (Trial) indlæses testdata normalt manuelt. For at håndtere større datamængder effektivt er klassen `ZSPAC112_CL_LOAD_ATS` (med interfacet `if_oo_adt_classrun`) udviklet til at:
@@ -34,7 +34,7 @@ I SAP BTP ABAP Environment (Trial) indlæses testdata normalt manuelt. For at h�
 2. Validere HTTP-statuskode (`200 OK`) og parse CSV-strengen til rækker og kolonner.
 3. Konvertere datatyper (`CONV #(...)`) og indsætte posterne i `ZSPAC112_ATS`.
 
-👉 *Se ABAP-klassen i [`src/`](https://github.com) (under `zspac112_cl_load_ats.clas.abap`).*
+👉 *Se ABAP-klassen i [zspac112_cl_load_ats.clas.abap](https://github.com/nielsthaumann/SAP/blob/main/src/zspac112_cl_load_ats.clas.abap).*
 
 ### 3. AI-evaluering & Benchmarking
 Til evaluering af CV'er op imod jobbeskrivelser er der anvendt **Gemma 3 12B** (lokalt afviklet LLM med ca. 8,5 mia. parametre i Multi-Layer Perceptron-lagene). 
@@ -50,7 +50,7 @@ Udover ABAP-koden indeholder dette repository de rå data og testresultater fra 
 
 * **[`ats_resume_dataset_elite_v3.csv`](https://github.com)** – Primært datasæt med CV'er, jobbeskrivelser og match-scores, som indlæses i SAP via ABAP.
 * **Benchmark-resultater (100 cases pr. jobrolle):**
-  * [`benchmark_resultater_Backend_Developer_100_cases.csv`](https://github.com)
+  * [`benchmark_resultater_Backend_Developer_100_cases.csv`](https://github.com/nielsthaumann/SAP/blob/main/ats_resume_dataset_elite_v3.csv)
   * [`benchmark_resultater_Data_Analyst_100_cases.csv`](https://github.com)
   * [`benchmark_resultater_Data_Scientist_100_cases.csv`](https://github.com)
   * [`benchmark_resultater_Frontend_Developer_100_cases.csv`](https://github.com)
