@@ -26,7 +26,7 @@ Tabellen er defineret i ABAP Dictionary og rummer både stamdata for ansøgere/j
 * **Scores & AI-analyse:** `skill_match_score`, `experience_match`, `education_match`, `final_score`, `shortlisted`, `similarity_score`, `ai_score`, `ai_feedback`
 * **Metadata:** `created_by`, `created_at`, `last_changed_by`, `last_changed_at`
 
-👉 *Se koden i [`src/`](https://github.com) (søg efter `zspac112_ats.tabl.xml` / definitionen af `ZSPAC112_ATS`).*
+👉 *Se koden i [`src/`]([zspac112_ats.tabl.xml](https://github.com/nielsthaumann/SAP/blob/main/src/zspac112_ats/zspac112_ats.tabl.xml).*
 
 ### 2. Automatiseret Data-loader (`ZSPAC112_CL_LOAD_ATS`)
 I SAP BTP ABAP Environment (Trial) indlæses testdata normalt manuelt. For at håndtere større datamængder effektivt er klassen `ZSPAC112_CL_LOAD_ATS` (med interfacet `if_oo_adt_classrun`) udviklet til at:
